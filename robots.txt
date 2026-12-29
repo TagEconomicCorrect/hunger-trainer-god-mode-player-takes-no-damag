@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tageconomiccorrect.github.io/hunger-trainer-god-mode-player-takes-no-damag/sitemap.xml
